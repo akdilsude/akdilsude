@@ -27,17 +27,21 @@ Welcome to my GitHub! I build the bridge between physical hardware and software.
 
 **Developer Environment & OS:** ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Makefile](https://img.shields.io/badge/Makefile-000000?style=for-the-badge&logo=make&logoColor=white)
 
+<br>
+
+**Industrial Automation:** ![Unity Pro XL](https://img.shields.io/badge/Unity%20Pro%20XL-3DCD58?style=for-the-badge&logo=schneiderelectric&logoColor=white) ![FluidSIM](https://img.shields.io/badge/FluidSIM-0091DC?style=for-the-badge&logoColor=white) ![PLC Programming](https://img.shields.io/badge/PLC%20Programming-444444?style=for-the-badge&logoColor=white)
+
 &nbsp;
 
 ### 🧠 Featured Projects
 
-* 🎮 **[cub3D](https://github.com/akdilsude/cub3D)**: A 3D game engine inspired by Wolfenstein 3D. Built entirely in C using the MiniLibX graphics library and mathematical Raycasting algorithms.
-* 🐚 **[minishell](https://github.com/akdilsude/minishell)**: Re-creation of a minimal bash shell focusing on process management (fork, execve), pipes, file redirections, and custom signal handling.
-* 🍝 **[philosophers](https://github.com/akdilsude/philosophers)**: Solution to the Dining Philosophers problem focusing on multithreading, mutexes, semaphores, and preventing race conditions/deadlocks.
-* 🗣️ **[minitalk](https://github.com/akdilsude/minitalk)**: Client-Server communication protocol built using UNIX signals (`SIGUSR1` & `SIGUSR2`).
-* 🗺️ **[so_long](https://github.com/akdilsude/so_long)**: 2D top-down game focusing on MiniLibX graphics, event handling, and pathfinding validation.
+* 🎮 **[3D Raycasting Engine](https://github.com/akdilsude/3D-raycasting-engine)**: A 3D game engine inspired by Wolfenstein 3D. Built entirely in C using the MiniLibX graphics library and mathematical Raycasting algorithms.
+* 🐚 **[Unix Shel](https://github.com/akdilsude/unix-shel)**: Re-creation of a minimal bash shell focusing on process management (fork, execve), pipes, file redirections, and custom signal handling.
+* 🍝 **[Multithreaded Dining Philosophers](https://github.com/akdilsude/multithreaded-dining-philosophers)**: Solution to the Dining Philosophers problem focusing on multithreading, mutexes, semaphores, and preventing race conditions/deadlocks.
+* 🗣️ **[UNIX Signal IPC Client-Server](https://github.com/akdilsude/unix-signal-ipc)**: Client-Server communication protocol built using UNIX signals (`SIGUSR1` & `SIGUSR2`).
+* 🗺️ **[so-long 2D Game](https://github.com/akdilsude/so-long-2d-game)**: 2D top-down game focusing on MiniLibX graphics, event handling, and pathfinding validation.
 * 📊 **[push_swap](https://github.com/akdilsude/push_swap)**: Optimized stack sorting algorithm using a limited set of instructions and minimal operations.
-* 🌐 **NetPractice**: Deep dive into networking, configuring IP addressing, subnetting, and routing protocols.
+* 🌐 **TCP/IP Network Routing**: Deep dive into networking, configuring IP addressing, subnetting, and routing protocols.
 * 🧩 **C++ Modules (00-09)**: A comprehensive journey into Object-Oriented Programming, covering Orthodox Canonical Form, polymorphism, templates, and STL containers.
 * 📚 **[libft](https://github.com/akdilsude/libft)**: Re-creation of C standard library functions (`malloc`, `string` manipulation, linked lists).
 
