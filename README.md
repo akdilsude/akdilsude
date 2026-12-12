@@ -36,7 +36,7 @@ Welcome to my GitHub! I build the bridge between physical hardware and software.
 ### 🧠 Featured Projects
 
 * 🎮 **[3D Raycasting Engine](https://github.com/akdilsude/3D-raycasting-engine)**: A 3D game engine inspired by Wolfenstein 3D. Built entirely in C using the MiniLibX graphics library and mathematical Raycasting algorithms.
-* 🐚 **[Unix Shel](https://github.com/akdilsude/unix-shel)**: Re-creation of a minimal bash shell focusing on process management (fork, execve), pipes, file redirections, and custom signal handling.
+* 🐚 **[Unix Shell](https://github.com/akdilsude/unix-shell)**: Re-creation of a minimal bash shell focusing on process management (fork, execve), pipes, file redirections, and custom signal handling.
 * 🍝 **[Multithreaded Dining Philosophers](https://github.com/akdilsude/multithreaded-dining-philosophers)**: Solution to the Dining Philosophers problem focusing on multithreading, mutexes, semaphores, and preventing race conditions/deadlocks.
 * 🗣️ **[UNIX Signal IPC Client-Server](https://github.com/akdilsude/unix-signal-ipc)**: Client-Server communication protocol built using UNIX signals (`SIGUSR1` & `SIGUSR2`).
 * 🗺️ **[so-long 2D Game](https://github.com/akdilsude/so-long-2d-game)**: 2D top-down game focusing on MiniLibX graphics, event handling, and pathfinding validation.
